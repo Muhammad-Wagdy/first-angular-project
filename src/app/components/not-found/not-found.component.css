@@ -1,0 +1,31 @@
+.not-found {
+  height: 100vh;
+  background-color: #1abc9c;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.error-code {
+  font-size: 8rem;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1;
+}
+
+.error-text {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.error-desc {
+  max-width: 400px;
+  font-size: 1rem;
+  opacity: 0.9;
+  margin-bottom: 30px;
+}
+

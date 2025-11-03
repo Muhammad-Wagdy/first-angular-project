@@ -1,0 +1,26 @@
+<div class="bg-white">
+  <div class="mb-4">
+    <div class="container pt-3">
+      <div class="star text-center pt-4 text-dark">
+        <h2 class="text-uppercase mb-3 fs-1 fw-bolder">portfolio component</h2>
+        <div class="d-flex justify-content-center align-items-center mb-3">
+          <div class="line me-4"></div>
+          <i class="fa-solid fa-star"></i>
+          <div class="line ms-3"></div>
+        </div>
+      </div>
+    </div>
+    <form class="w-50 p-3 mx-auto mt-5">
+
+        <input id="userName"[(ngModel)]="user.name" name="userName" type="text" placeholder="userName" class="form-control border-0 border-bottom mb-3 py-3 position-relative">
+
+        <input id="userAge"[(ngModel)]="user.age" name="userAge" type="text" placeholder="userAge" class="form-control border-0 border-bottom mb-3 py-3 position-relative">
+
+        <input id="userEmail"[(ngModel)]="user.email" name="userEmail" type="email" placeholder="userEmail" class="form-control border-0 border-bottom mb-3 py-3 position-relative">
+
+        <input id="userPassword"[(ngModel)]="user.password" name="userPassword" type="password" placeholder="userPassword" class="form-control border-0 border-bottom mb-3 py-3 position-relative">
+
+      <button class="btn btn-success mt-4 text-white">Send</button>
+    </form>
+  </div>
+</div>

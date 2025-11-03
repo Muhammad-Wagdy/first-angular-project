@@ -1,0 +1,42 @@
+.line{
+  width: 80px;
+  height: 3px;
+  background-color: black;
+}
+.layer{
+  background-color: #1abc9ce6;
+  opacity: 0;
+  transition: 0.7s opacity;
+  cursor: pointer ;
+  -webkit-transition: 0.7s opacity;
+  -moz-transition: 0.7s opacity;
+  -ms-transition: 0.7s opacity;
+  -o-transition: 0.7s opacity;
+}
+.layer:hover{
+  opacity: 1;
+}
+.closer-pic {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1050;
+  background-color: rgba(0, 0, 0, 0.8);
+  width: 100vw;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.closer-pic.visible {
+  display: flex;
+}
+
+.closer-pic img {
+  max-width: 60%;
+  max-height: 70%;
+  border: 3px solid #fff;
+  border-radius: 10px;
+}

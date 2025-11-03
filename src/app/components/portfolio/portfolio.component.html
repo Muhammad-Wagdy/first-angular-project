@@ -1,0 +1,30 @@
+<div class="bg-white position-relative">
+  <div class="pt-4">
+    <div class="star text-center pt-4 text-dark">
+      <h2 class="text-uppercase mb-3 fs-1 fw-bolder">portfolio component</h2>
+      <div class="d-flex justify-content-center align-items-center mb-3">
+        <div class="line me-4"></div>
+        <i class="fa-solid fa-star"></i>
+        <div class="line ms-3"></div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="row g-5 pb-4">
+        @for(img of images; track img){
+          <div class="col-lg-4 col-md-6">
+            <div class="rounded-3 overflow-hidden position-relative"
+            (click)="showImg(img)">
+              <img [src]="img" alt="" class="w-100 rounded-3">
+              <div class="layer position-absolute start-0 top-0 w-100 h-100 d-flex justify-content-center align-items-center"><i class="text-white fa-solid fa-plus fa-6x"></i></div>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+  <div class="closer-pic z-1"
+  [class.visible]="selectedImg"
+  (click)="hideImg()">
+    <img class="w-50" [src]="selectedImg" alt="" (click)="$event.stopPropagation()">
+  </div>
+</div>
