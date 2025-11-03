@@ -3,7 +3,7 @@ import { FormsModule } from '@angular/forms';
 
 interface IUser{
   name : string
-  age : number
+  age : number | null
   email: string
   password : string
 }
@@ -16,11 +16,10 @@ interface IUser{
 })
 
 
-
 export class ContactComponent {
   user : IUser = {
     name : '',
-    age : 0,
+    age : null ,
     email : '',
     password : '',
   }
